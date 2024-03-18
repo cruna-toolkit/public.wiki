@@ -1,4 +1,3 @@
-# Installation
 ## Preparatory steps
 
 ### 1.) Configuration
