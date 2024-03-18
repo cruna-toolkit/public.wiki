@@ -30,7 +30,7 @@ Instead of reinventing the wheel we recommend to base CRUNA on existing librarie
 - load HDF5 (providing \$HDF5\_ROOT)
 > Tested combinations are (`GCC 9.3.*` `OpenMPI 3.1.5` `OpenBLAS 0.3.7` `FFTW 3.3.8` `HDF5 1.10.6`).
 
-Only in case your system does not natively provide all necessary libraries the `makefile` provides addtional targets (for `OpenBLAS 0.3.14`, `FFTW 3.3.8`, `HDF5 1.12.0`). To build these please refer to the [generic library build](build_own_generic_libraries.md).
+Only in case your system does not natively provide all necessary libraries the `makefile` provides addtional targets (for `OpenBLAS 0.3.14`, `FFTW 3.3.8`, `HDF5 1.12.0`). To build these please refer to the [generic library build](Build-your-own-generic-libaries).
 
 ## Install CRUNA
 
