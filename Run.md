@@ -1,4 +1,4 @@
-After successful [installation](install.md) - including the setup of a [cruna.conf](../../cruna.conf.example) - you can run your $CASE as follows:
+After successful [installation](Installation) - including the setup of a [cruna.conf](../../cruna.conf.example) - you can run your $CASE as follows:
 
 ## 1.) Run CRUNA
 
