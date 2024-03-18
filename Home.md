@@ -4,9 +4,9 @@ CRUNA is an (aero)acoustic solver that can find, reconstruct, or optimize sound 
 
 ## Content
 [License  ](LICENSE)  
-[Install  ](docs/public/install.md)
-[Install 2 ](wiki/Installation)
-[Run      ](docs/public/run.md)
+[Install  ](docs/public/install.md)  
+[Install 2 ](wiki/Installation)  
+[Run      ](docs/public/run.md)  
 
 
 
