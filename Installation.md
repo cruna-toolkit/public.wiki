@@ -5,7 +5,7 @@ First create your own config file in your main CRUNA directory:
 `cp cruna.conf.example cruna.conf`  
 Inside `cruna.conf` you can adjust the `USER`, and the `CASE`. 
 Exemplary, [cruna.conf.example](../blob/main/cruna.conf.example) holds the user `unit_test` and the case `acoustic_gauss_pulse`. A `USER` and a `CASE` require corresponding case files located in `./usr/$USER/$CASE/*`.  
-A GNU and an Intel build is supported by setting `COMP = gnu` or `intel`.
+A GNU, an Intel, and an AOCC (AMD) build is supported by setting `COMP = gnu`, `intel`, or `aocc`.
 Furthermore `cruna.conf` specifies a `$GENERIC_MAKEFILE` and a `$LOCAL_MAKEFILE` (see next section).
 
 ### 2.) Makefile setup
